@@ -54,7 +54,7 @@ version, notas, repo, firma = sys.argv[1:]
 url = f"https://github.com/{repo}/releases/download/actualizador/ConvertBOX_{version}_aarch64.app.tar.gz"
 print(json.dumps({
     "version": version,
-    "notes": notas,
+    "notes": notas.replace("**", ""), # la app las enseña sin formato
     "pub_date": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     "platforms": {"darwin-aarch64": {"signature": open(firma).read().strip(), "url": url}},
 }, ensure_ascii=False, indent=2))
