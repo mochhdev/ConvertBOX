@@ -3,7 +3,7 @@
 # Con --ensayo al final, deja los archivos en target/publicar y no sube nada.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-version="${1:-}"; notas="${2:-}"; repo="pamarod2006salamanca-eng/ConvertBOX"; clave="$HOME/.tauri/convertbox.key"
+version="${1:-}"; notas="${2:-}"; repo="mochhdev/ConvertBOX"; clave="$HOME/.tauri/convertbox.key"
 falla() { echo "✗ $1" >&2; exit 1; }
 
 [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && -n "$notas" ]] || falla 'Uso: scripts/publica.sh 1.0.1 "Qué hay de nuevo"'

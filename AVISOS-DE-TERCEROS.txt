@@ -5,7 +5,7 @@ autores y conserva su licencia, que está más abajo. El código fuente de cada
 una está en la dirección que la acompaña. El de los programas incluidos con
 licencia GPL, AGPL, LGPL o MPL, en la versión exacta, con sus parches y la
 forma de compilarlos, se descarga junto a la app:
-https://github.com/pamarod2006salamanca-eng/ConvertBOX/releases/tag/actualizador
+https://github.com/mochhdev/ConvertBOX/releases/tag/actualizador
 
 ConvertBOX los ejecuta como programas aparte, desde Contents/Resources/motores.
 yt-dlp, Pandoc, LibreOffice y Calibre no vienen con la app: se descargan de sus

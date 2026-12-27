@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/icono.svg" width="120" alt=""></p>
 <h1 align="center">ConvertBOX</h1>
 <p align="center">Convierte archivos, descarga vídeos, edita PDF y usa IA, todo en tu Mac.</p>
-<p align="center"><a href="https://github.com/pamarod2006salamanca-eng/ConvertBOX/releases/latest"><b>Descargar la última versión</b></a></p>
+<p align="center"><a href="https://github.com/mochhdev/ConvertBOX/releases/latest"><b>Descargar la última versión</b></a></p>
 
 ![Pantalla de conversión](docs/captura.jpg)
 
@@ -21,7 +21,7 @@ Los originales no se modifican y tus archivos no salen del equipo. Solo usan Int
 
 Hace falta un Mac con chip Apple y macOS 15 o posterior.
 
-1. Descarga el archivo `.dmg` de la [última versión](https://github.com/pamarod2006salamanca-eng/ConvertBOX/releases/latest) y ábrelo.
+1. Descarga el archivo `.dmg` de la [última versión](https://github.com/mochhdev/ConvertBOX/releases/latest) y ábrelo.
 2. Arrastra **ConvertBOX** a **Applications**.
 3. Ábrela. La primera vez macOS avisará de que no puede verificarla, porque no está registrada en Apple. Cierra el aviso y ve a **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente**.
 
@@ -94,4 +94,4 @@ Rust y Tauri 2, con interfaz en React. Cómo compilarlo y por qué está hecho a
 
 ConvertBOX es software libre, con licencia [GPL-3.0](LICENSE). Puedes usarla, copiarla, modificarla y distribuirla. Si distribuyes una versión cambiada, tiene que llevar la misma licencia y su código.
 
-La app incluye programas y piezas libres de otros autores, que conservan su propia licencia: [avisos de terceros](AVISOS-DE-TERCEROS.txt). El código exacto de los motores incluidos está en [esta descarga](https://github.com/pamarod2006salamanca-eng/ConvertBOX/releases/tag/actualizador).
+La app incluye programas y piezas libres de otros autores, que conservan su propia licencia: [avisos de terceros](AVISOS-DE-TERCEROS.txt). El código exacto de los motores incluidos está en [esta descarga](https://github.com/mochhdev/ConvertBOX/releases/tag/actualizador).
